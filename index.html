@@ -3,52 +3,86 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Para ti</title>
 <style>
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
   body {
     margin: 0;
     min-height: 100vh;
     display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 24px;
-    box-sizing: border-box;
+    padding: 24px 16px;
     background: #ffe4ec;
     color: #000;
     font-family: "Times New Roman", Times, serif;
-    font-size: 26px;
+    font-size: 11pt;
     line-height: 1.5;
-    text-align: center;
   }
-  p {
-    max-width: 600px;
-    margin: 0;
-    white-space: pre-line;
-    overflow-wrap: anywhere;
+  #corazon {
+    margin: auto;
+    padding: 10px;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    animation: latido 1.4s ease-in-out infinite;
   }
+  #corazon svg { display: block; width: 150px; height: 150px; }
+  @keyframes latido { 50% { transform: scale(1.1); } }
+  #carta {
+    width: 100%;
+    max-width: 640px;
+    margin: auto;
+    padding: 24px;
+    background: #fffde7;
+    border-radius: 8px;
+    text-align: justify;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+  }
+  p { margin: 0 0 12px; }
+  p:last-child { margin-bottom: 0; }
+  ol { margin: 0 0 12px; padding-left: 24px; }
+  li { margin-bottom: 10px; }
 </style>
 </head>
 <body>
-<p>Mi preciosa, ¿qué pasó?
-Para calmarnos, vamos a recordar momentos lindos juntas ¿sí? 
-Puedes escogerlos al azar o puedes leerlos todos, como prefieras.
 
-1. Cuando fuimos a McDonalds con Suki y yo viéndola a ella le dije que tenia unos ojos bien lindos como los de Chichu y nos reímos porque pensaste que eran tus ojos de los que hablaba. Luego de enamorarme de ti, no quiero ver otros ojitos al despertarme.
-2. Cuando luego de Tizón pasamos por Pita y te compraste algo que después me ofreciste. Fue la primera vez que me tocaste el brazo para que me diera cuenta. Me hizo derretirme un poco por ti. Me gusta que seas tan delicada conmigo.
-3. Cuando en oxapampa hablamos en Selvámonos y pasaste tu mano caliente por mi espalda fría en ánimos de que no esté tan al descubierto. Recuerdo que solo tu tacto me hizo reír de lo simple que todo era, pero contigo siempre será especial.
-4. Cuando en ese fin de semana fuimos al cine y me dijiste que me case contigo (si mi memoria no falla, fue la primera vez). No había forma de negar que en esta vida solo quería estar a tu lado. Quiero casarme contigo siempre.
-5. Cuando en Barranco te dije lo mucho que me gustaban los abrazos. Nos dimos uno tan lindo que fue incómodo para ti (un poco), pero no dejó de ser un recuerdo que espero nunca olvidar. Gracias por confiar en mí ese día y todas las veces que desees.
-6. Cuando escuchamos la playlist en el carro y empezábamos a sumar más canciones. Me gusta escucharte cantar y que me digas "escucha" porque me siento parte de ti.
-7. Amor, recuerda cuando te titulaste y toda la tranquilidad de después. Ahora que conozco más lo que te pesa y atormenta, sé que la persona que se tituló ese día merece cada reconocimiento y que todas las personas que conozca sean curiosas por toda ella. Te amo y enorgullece amarte.
-8. Cuando se me escapó un "te amo". Me sorprende habérmelo guardado hasta ese punto, la verdad. Menos mal no corriste hacia otra dirección y te quedaste conmigo (jiji). Creo que fue un momento tierno y para pensar, quizá.
-9. Nuestros chats de whatsapp. Busca "amo estar creando una vida contigo" yo amo mucho esa foto, me pone siempre una sonrisa en la cara.
-10. Cuando me pediste estar un 5 de noviembre del 2026. Guardo esa carta tan preciosa y la leo cuando me siento triste por algún motivo. Ambas queremos estar con la otra y eso es lo que importa. 
+<button id="corazon" aria-label="Abrir el mensaje">
+  <svg viewBox="0 0 24 24" fill="#e0245e"><path d="M12 21C5 15 2 12 2 8a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 4-3 7-10 13z"/></svg>
+</button>
 
-Esta lista será actualizada. Ultima actualización 9:12 a.m. 26/12/2026
+<div id="carta" hidden>
+<p>Mi preciosa, ¿qué pasó?<br>
+Para calmarnos, vamos a recordar momentos lindos juntas ¿sí?<br>
+Puedes escogerlos al azar o puedes leerlos todos, como prefieras.</p>
 
-Lo que sea que estés pasando mi amor, espero que lo puedas compartir conmigo para aliviarte la carga. Espero que lo que sea que te esté pesando pueda disolverse poco a poco. 
+<ol>
+<li>Cuando fuimos a McDonalds con Suki y yo viéndola a ella le dije que tenia unos ojos bien lindos como los de Chichu y nos reímos porque pensaste que eran tus ojos de los que hablaba. Luego de enamorarme de ti, no quiero ver otros ojitos al despertarme.</li>
+<li>Cuando luego de Tizón pasamos por Pita y te compraste algo que después me ofreciste. Fue la primera vez que me tocaste el brazo para que me diera cuenta. Me hizo derretirme un poco por ti. Me gusta que seas tan delicada conmigo.</li>
+<li>Cuando en oxapampa hablamos en Selvámonos y pasaste tu mano caliente por mi espalda fría en ánimos de que no esté tan al descubierto. Recuerdo que solo tu tacto me hizo reír de lo simple que todo era, pero contigo siempre será especial.</li>
+<li>Cuando en ese fin de semana fuimos al cine y me dijiste que me case contigo (si mi memoria no falla, fue la primera vez). No había forma de negar que en esta vida solo quería estar a tu lado. Quiero casarme contigo siempre.</li>
+<li>Cuando en Barranco te dije lo mucho que me gustaban los abrazos. Nos dimos uno tan lindo que fue incómodo para ti (un poco), pero no dejó de ser un recuerdo que espero nunca olvidar. Gracias por confiar en mí ese día y todas las veces que desees.</li>
+<li>Cuando escuchamos la playlist en el carro y empezábamos a sumar más canciones. Me gusta escucharte cantar y que me digas "escucha" porque me siento parte de ti.</li>
+<li>Amor, recuerda cuando te titulaste y toda la tranquilidad de después. Ahora que conozco más lo que te pesa y atormenta, sé que la persona que se tituló ese día merece cada reconocimiento y que todas las personas que conozca sean curiosas por toda ella. Te amo y enorgullece amarte.</li>
+<li>Cuando se me escapó un "te amo". Me sorprende habérmelo guardado hasta ese punto, la verdad. Menos mal no corriste hacia otra dirección y te quedaste conmigo (jiji). Creo que fue un momento tierno y para pensar, quizá.</li>
+<li>Nuestros chats de whatsapp. Busca "amo estar creando una vida contigo" yo amo mucho esa foto, me pone siempre una sonrisa en la cara.</li>
+<li>Cuando me pediste estar un 5 de noviembre del 2026. Guardo esa carta tan preciosa y la leo cuando me siento triste por algún motivo. Ambas queremos estar con la otra y eso es lo que importa.</li>
+</ol>
 
-Te amo.
-</p>
+<p>Esta lista será actualizada. Ultima actualización 26/12/2026</p>
+
+<p>Lo que sea que estés pasando mi amor, espero que lo puedas compartir conmigo para aliviarte la carga. Espero que lo que sea que te esté pesando pueda disolverse poco a poco.</p>
+
+<p>Te amo.</p>
+</div>
+
+<script>
+document.getElementById("corazon").onclick = function () {
+  this.hidden = true;
+  document.getElementById("carta").hidden = false;
+  window.scrollTo(0, 0);
+};
+</script>
 </body>
 </html>
